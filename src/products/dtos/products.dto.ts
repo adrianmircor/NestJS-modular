@@ -5,7 +5,8 @@ import {
   IsNotEmpty,
   IsPositive,
 } from 'class-validator';
-import { PartialType } from '@nestjs/mapped-types';
+//import { PartialType } from '@nestjs/mapped-types';
+import { PartialType } from '@nestjs/swagger';// Para mostrar en la doc. de Swagger
 
 export class CreateProductDto {
   @IsString()
